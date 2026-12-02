@@ -70,10 +70,10 @@ test("succes onest în demo: nimic trimis, rezervă cu WhatsApp, apel, SMS și e
   await expect(page.locator(".done__summary")).toContainText("miercuri, 4 noiembrie");
 
   const wa = await page.getByRole("link", { name: "Trimite pe WhatsApp" }).getAttribute("href");
-  expect(wa).toMatch(/^https:\/\/wa\.me\/40712345678\?text=/);
+  expect(wa).toMatch(/^https:\/\/wa\.me\/40700000000\?text=/);
   expect(decodeURIComponent(wa!.split("text=")[1])).toContain("Mesaj: Prima vizită");
-  await expect(page.getByRole("link", { name: /^Sună/ }).first()).toHaveAttribute("href", "tel:+40712345678");
-  await expect(page.getByRole("link", { name: "SMS" })).toHaveAttribute("href", /^sms:\+40712345678\?body=/);
+  await expect(page.getByRole("link", { name: /^Sună/ }).first()).toHaveAttribute("href", "tel:+40700000000");
+  await expect(page.getByRole("link", { name: "SMS" })).toHaveAttribute("href", /^sms:\+40700000000\?body=/);
   await expect(page.getByRole("link", { name: "E-mail" })).toHaveAttribute("href", /^mailto:/);
 
   // Nimic trimis: nicio cerere POST și nicio cerere spre alt domeniu
