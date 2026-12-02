@@ -28,7 +28,7 @@ export interface StaffMember {
 export const staff: StaffMember[] = [
   {
     id: "irina",
-    name: "Irina Matei",
+    name: "Terapeut principal [exemplu]",
     role: "Fondatoare, terapeut principal",
     specialties: ["terapeutic", "relaxare", "pietre-calde"],
     years: 12,
@@ -39,7 +39,7 @@ export const staff: StaffMember[] = [
   },
   {
     id: "andrei",
-    name: "Andrei Stan",
+    name: "Terapeut masaj sportiv [exemplu]",
     role: "Terapeut masaj sportiv",
     specialties: ["sportiv", "terapeutic"],
     years: 8,
@@ -50,7 +50,7 @@ export const staff: StaffMember[] = [
   },
   {
     id: "maria",
-    name: "Maria Dobre",
+    name: "Terapeut aromaterapie [exemplu]",
     role: "Terapeut aromaterapie și ritualuri",
     specialties: ["aromaterapie", "pietre-calde", "cuplu"],
     years: 9,
@@ -61,7 +61,7 @@ export const staff: StaffMember[] = [
   },
   {
     id: "elena",
-    name: "Elena Pavel",
+    name: "Terapeut masaj facial [exemplu]",
     role: "Terapeut masaj facial și anticelulitic",
     specialties: ["facial", "anticelulitic", "relaxare"],
     years: 6,

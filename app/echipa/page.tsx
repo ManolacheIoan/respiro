@@ -81,7 +81,7 @@ export default function TeamPage() {
                   <th scope="col">Serviciu</th>
                   {staff.map((p) => (
                     <th scope="col" key={p.id}>
-                      {p.name.split(" ")[0]}
+                      {p.name.replace(/\s*\[exemplu\]$/, "")}
                     </th>
                   ))}
                 </tr>

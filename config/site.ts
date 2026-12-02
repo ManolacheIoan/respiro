@@ -33,15 +33,15 @@ export const site = {
   shortDescription:
     "studio de masaj și relaxare: masaj de relaxare, terapeutic, sportiv, cu pietre calde, aromaterapie și ritualuri pentru cupluri.",
   /** Afișat pe site. */
-  phone: "0712 345 678",
+  phone: "07XX XXX XXX",
   /** Folosit în linkurile tel: (format internațional, fără spații). */
-  phoneHref: "+40712345678",
+  phoneHref: "+40700000000",
   /** Număr pentru linkul WhatsApp (wa.me), fără „+” și fără spații. */
-  whatsapp: "40712345678",
-  email: "programari@respiro-masaj.ro",
+  whatsapp: "40700000000",
+  email: "programari@exemplu.ro",
   area: "România",
   address: {
-    street: "Strada Teilor nr. 7, parter",
+    street: "Str. Exemplu nr. 7, parter",
     country: "România",
     directions: "Intrarea este din curtea interioară, a doua ușă pe dreapta. Avem un loc de parcare rezervat clienților.",
   },

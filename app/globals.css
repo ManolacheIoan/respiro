@@ -3537,3 +3537,14 @@ fieldset:disabled .amount span {
 .hero__grid > * {
   min-width: 0;
 }
+
+/* Banda „site demonstrativ” de deasupra antetului */
+.demo-band {
+  background: #2f3a33;
+  color: #f7f3ec;
+  font-size: 12px;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+  text-align: center;
+  padding: 6px 12px;
+}
